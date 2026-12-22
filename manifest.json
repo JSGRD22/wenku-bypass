@@ -1,8 +1,8 @@
 {
   "manifest_version": 2,
-  "name": "百度文库免登录",
-  "version": "1.0.0",
-  "description": "绕过百度文库登录墙，无需登录畅享万篇文章。",
+  "name": "百度文库免VIP",
+  "version": "1.0.1",
+  "description": "绕过百度文库VIP限制，无需会员畅享百万篇文章。",
   "permissions": [
     "webRequest",
     "webRequestBlocking",
@@ -29,6 +29,9 @@
       "run_at": "document_start"
     }
   ],
+  "icons": {
+    "1080": "wenku-bypass.png"
+  },
   "browser_specific_settings": {
     "gecko": {
       "data_collection_permissions": {
